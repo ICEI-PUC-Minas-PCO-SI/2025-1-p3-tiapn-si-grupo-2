@@ -7,6 +7,8 @@ const db = mysql.createConnection({
   database: "fixwise"
 });
 
+let connection;
+
 async function connect() {
   if (!connection) {
     connection = await mysql.createConnection({

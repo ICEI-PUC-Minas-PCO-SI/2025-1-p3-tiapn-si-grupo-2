@@ -5,7 +5,7 @@ function verificarAdmin(req, res, next) {
     return res.status(401).json({ erro: 'Usuário não autenticado' });
   }
 
-  if (usuario.TipoUsuario !== 2) { // 2 = Admin
+  if (usuario.TipoUsuario !== 1) { // 1 = Admin
     return res.status(403).json({ erro: 'Acesso negado. Permissão apenas para administradores.' });
   }
 
